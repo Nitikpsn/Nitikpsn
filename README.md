@@ -21,6 +21,12 @@ I work on software development, AI-powered applications, backend systems, and we
 
 ### Connect with me
 
-[Website](https://nitikpsn.xyz) · [LinkedIn](https://linkedin.com/in/nitik-paswan-10474b356/) · [X](https://x.com/nitikpaswan)
+ [Website](https://nitikpsn.xyz) · [LinkedIn](https://linkedin.com/in/nitik-paswan-10474b356/) · [X](https://x.com/nitikpaswan)
 
 
+<details>
+  <summary><strong>Hackatime </strong></summary>
+  <p align="center">
+    <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=Nitikpsn&api_domain=hackatime.hackclub.com&theme=transparent&hide_border=true&custom_title=Hackatime+Stats&layout=compact&cache_seconds=21600&langs_count=8" alt="Hackatime coding activity and language stats" />
+  </p>
+</details>
