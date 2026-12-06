@@ -4,7 +4,7 @@ Hi its me  **Nitik** :
 
  <div align="center">
 
-<img src="./threadlocked-2026-1280.png" width="100%" alt="Nitik's GitHub banner">
+<img src="./threadlocked-2026-1280.png" width="85%" alt="Nitik's GitHub banner">
 
 
 **Developer · High Schooler · Builder**
